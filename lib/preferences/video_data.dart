@@ -1,0 +1,68 @@
+final List<Map<String, String>> videos = [
+  {
+    "title": "Flutter Tutorial Part 1",
+    "url": "https://example.com/video1.m3u8",
+    "duration": "12:45",
+    "time": "10:45 AM",
+    "thumbnail": "assets/images/usese.png",
+    "day": "Today",
+  },
+  {
+    "title": "Flutter State Management",
+    "url": "https://example.com/video2.m3u8",
+    "duration": "23:15",
+    "time": "8:20 AM",
+    "thumbnail": "assets/images/usese.png",
+    "day": "Yesterday",
+  },
+  {
+    "title": "Building HLS Player",
+    "url": "https://example.com/video3.m3u8",
+    "duration": "45:30",
+    "time": "12:10 PM",
+    "thumbnail": "assets/images/usese.png",
+    "day": "2 days ago",
+  },
+  {
+    "title": "Dark & Light Theme in flutter",
+    "url": "https://example.com/video4.m3u8",
+    "duration": "18:22",
+    "time": "9:30 AM",
+    "thumbnail": "assets/images/usese.png",
+    "day": "3 days ago",
+  },
+  {
+    "title": "Dark & Light Theme in flutter",
+    "url": "https://example.com/video4.m3u8",
+    "duration": "18:22",
+    "time": "9:30 AM",
+    "thumbnail": "assets/images/usese.png",
+    "day": "3 days ago",
+  },
+  {
+    "title": "Dark & Light Theme in flutter",
+    "url": "https://example.com/video4.m3u8",
+    "duration": "18:22",
+    "time": "9:30 AM",
+    "thumbnail": "assets/images/usese.png",
+    "day": "3 days ago",
+  },
+  {
+    "title": "Dark & Light Theme in flutter",
+    "url": "https://example.com/video4.m3u8",
+    "duration": "18:22",
+    "time": "9:30 AM",
+    "thumbnail": "assets/images/usese.png",
+    "day": "3 days ago",
+  },
+  {
+    "title": "Dark & Light Theme in flutter",
+    "url": "https://example.com/video4.m3u8",
+    "duration": "18:22",
+    "time": "9:30 AM",
+    "thumbnail": "assets/images/usese.png",
+    "day": "3 days ago",
+  },
+];
+List<Map<String, String>> favouriteVideos = [];
+List<Map<String, String>> downloadedVideos = [];
